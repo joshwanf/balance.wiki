@@ -5,7 +5,7 @@ Capstone project for App Academy
 # Tech stack (for approval)
 
 Back end
-- Fastify
+- Fastify for typed schemas
 - Sequelize or Prisma
 
 Front end
