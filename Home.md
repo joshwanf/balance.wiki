@@ -6,7 +6,7 @@ Capstone project for App Academy
 
 Back end
 - Fastify for typed schemas
-- Prisma
+- Prisma for type safety
 - Postgres dev server
 
 Front end
