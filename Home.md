@@ -6,7 +6,8 @@ Capstone project for App Academy
 
 Back end
 - Fastify for typed schemas
-- Sequelize or Prisma
+- Prisma
+- Postgres dev server
 
 Front end
 - React
