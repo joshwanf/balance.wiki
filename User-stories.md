@@ -44,18 +44,25 @@ When I'm on either the Sign Up or Log In Pages:
 - I can click on a Demo User button to log me in and allow me access as a normal user.
   - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-# Institution
+# Transaction
 
-As a logged-in user, I want to be able to add a new Institution to my account
-- When I am on the Accounts Page
-  - I would like to be able to add a new Institution to my account
-    - So that I can add Accounts from that Institution
+## Create new Transaction
 
-# Account
+As a logged-in user, I want to be able to add a new Transaction
+- When I am on the Transactions Page
+  - I would like to be able to add a new Transaction to my account
 
-- When I am on the Accounts Page
-  - I would like to add a new Account to an existing Institution
-    - So that I can add Transactions to that Account
+## Edit Transaction details (date, name, amount, CategoryItem, Tags)
+
+As a logged-in user, I want to be able to edit a Transaction
+- When I am on the Transactions Page
+  - I would like to be able to edit a Transaction by clicking on the name, date, amount, CategoryItem, or Tags
+
+## Delete a Transaction
+
+As a logged-in user, I want to be able to delete a Transaction
+- When I am on the Transactions Page
+  - I would like to be able to delete a Transaction by clicking on a "delete Transaction" menu
 
 # Budget
 
@@ -122,10 +129,15 @@ When I am a logged-in user, I want to be able to delete a new Category
 
 ## Delete a CategoryItem
 
-# Transaction
+# Institution
 
-## Create new Transaction
+As a logged-in user, I want to be able to add a new Institution to my account
+- When I am on the Accounts Page
+  - I would like to be able to add a new Institution to my account
+    - So that I can add Accounts from that Institution
 
-## Edit Transaction details (date, name, amount, CategoryItem)
+# Account
 
-## Delete a Transaction
+- When I am on the Accounts Page
+  - I would like to add a new Account to an existing Institution
+    - So that I can add Transactions to that Account
