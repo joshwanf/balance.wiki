@@ -44,23 +44,71 @@ When I'm on either the Sign Up or Log In Pages:
 - I can click on a Demo User button to log me in and allow me access as a normal user.
   - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
+# Institution
+
+As a logged-in user, I want to be able to add a new Institution to my account
+- When I am on the Accounts Page
+  - I would like to be able to add a new Institution to my account
+    - So that I can add Accounts from that Institution
+
+# Account
+
+- When I am on the Accounts Page
+  - I would like to add a new Account to an existing Institution
+    - So that I can add Transactions to that Account
+
 # Budget
+
+## Viewing Budgets
+
+When I am a logged-in user, I want to be able to view my Budgets
+- When I am on the Budgets Page
+  - I would like to select a Budget from a dropdown menu in the sidebar
 
 ## Create new Budget
 
+When I am a logged-in user, I want to be able to create a new Budget
+- When I am on the Budgets Page
+  - I would like to select "Create a New Budget" from a dropdown menu in the sidebar
+
 ## Edit name
+
+When I am a logged-in user, I want to be able to edit a Budget name
+- When I am on the Budgets Page
+  - I would like to edit a Budget name by clicking on an "edit Budget" button
 
 ## Delete a Budget
 
+When I am a logged-in user, I want to be able to delete a Budget name
+- When I am on the Budgets Page
+  - I would like to delete a Budget name by clicking on a "delete Budget" button
+
 # Category
+
+## Viewing Categories
+
+When I am a logged-in user, I want to be able to view my Categories
+- When I am on the Budgets Page
+  - I would like to view a list of Categories related to that Budget in the main content area
 
 ## Create new Category
 
-## Edit Category name
+When I am a logged-in user, I want to be able to create a new Category
+- When I am on the Budgets Page
+  - I would like to create a new of Category by clicking on a "create Category" button
 
-## Edit Category amount
+## Edit Category name and amount
+
+When I am a logged-in user, I want to be able to edit my Category name and amount
+- When I am on the Budgets Page
+  - I would like to edit a Category name by clicking on the name and changing it
+  - I would like to edit a Category amount by clicking on the amount and changing it
 
 ## Delete a Category
+
+When I am a logged-in user, I want to be able to delete a new Category
+- When I am on the Budgets Page
+  - I would like to delete a Category by clicking on a "delete Category" button
 
 # CategoryItem
 
