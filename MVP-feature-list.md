@@ -21,3 +21,7 @@
 # Transaction
 
 - Logged-in users can create, view, edit, and delete a Transaction
+
+# Tags
+
+- Logged-in users can create, view, edit, and delete a Tag from a Transaction
