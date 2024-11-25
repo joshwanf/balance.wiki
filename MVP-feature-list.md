@@ -14,10 +14,6 @@
 
 - Logged-in users can create, view, edit, and delete a Category
 
-# CategoryItem
-
-- Logged-in users can create, view, edit, and delete a CategoryItem
-
 # Transaction
 
 - Logged-in users can create, view, edit, and delete a Transaction
